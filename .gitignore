@@ -48,3 +48,8 @@ Thumbs.db
 # PostgreSQL (local data)
 # =========================
 pgdata/
+
+# =========================
+# Docs (internal specs)
+# =========================
+docs/
